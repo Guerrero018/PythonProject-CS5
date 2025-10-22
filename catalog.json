@@ -1,0 +1,151 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Coca-Cola 2L",
+            "price": 1.99,
+            "stock": 50,
+            "category": "Beverages"
+        },
+        {
+            "id": 2,
+            "name": "Orange Juice 1L",
+            "price": 2.49,
+            "stock": 30,
+            "category": "Beverages"
+        },
+        {
+            "id": 3,
+            "name": "Milk 1L",
+            "price": 1.29,
+            "stock": 40,
+            "category": "Dairy"
+        },
+        {
+            "id": 4,
+            "name": "Butter 250g",
+            "price": 2.99,
+            "stock": 20,
+            "category": "Dairy"
+        },
+        {
+            "id": 5,
+            "name": "Cheddar Cheese 200g",
+            "price": 3.49,
+            "stock": 15,
+            "category": "Dairy"
+        },
+        {
+            "id": 6,
+            "name": "Bananas (per kg)",
+            "price": 1.09,
+            "stock": 25,
+            "category": "Fruits & Vegetables"
+        },
+        {
+            "id": 7,
+            "name": "Apples (per kg)",
+            "price": 1.99,
+            "stock": 30,
+            "category": "Fruits & Vegetables"
+        },
+        {
+            "id": 8,
+            "name": "Carrots (per kg)",
+            "price": 0.99,
+            "stock": 20,
+            "category": "Fruits & Vegetables"
+        },
+        {
+            "id": 9,
+            "name": "French Baguette",
+            "price": 1.49,
+            "stock": 15,
+            "category": "Bakery"
+        },
+        {
+            "id": 10,
+            "name": "Whole Wheat Bread",
+            "price": 2.29,
+            "stock": 10,
+            "category": "Bakery"
+        },
+        {
+            "id": 11,
+            "name": "Chicken Breast (per kg)",
+            "price": 5.99,
+            "stock": 20,
+            "category": "Meat & Seafood"
+        },
+        {
+            "id": 12,
+            "name": "Salmon Fillet (per kg)",
+            "price": 14.99,
+            "stock": 10,
+            "category": "Meat & Seafood"
+        },
+        {
+            "id": 13,
+            "name": "Potato Chips 200g",
+            "price": 2.49,
+            "stock": 25,
+            "category": "Snacks"
+        },
+        {
+            "id": 14,
+            "name": "Salted Peanuts 250g",
+            "price": 1.99,
+            "stock": 30,
+            "category": "Snacks"
+        },
+        {
+            "id": 15,
+            "name": "Chocolate Bar 100g",
+            "price": 1.49,
+            "stock": 40,
+            "category": "Snacks"
+        },
+        {
+            "id": 16,
+            "name": "Toilet Paper (12 rolls)",
+            "price": 5.99,
+            "stock": 50,
+            "category": "Household"
+        },
+        {
+            "id": 17,
+            "name": "Dishwashing Liquid 500ml",
+            "price": 2.49,
+            "stock": 35,
+            "category": "Household"
+        },
+        {
+            "id": 18,
+            "name": "Laundry Detergent 1kg",
+            "price": 7.99,
+            "stock": 20,
+            "category": "Household"
+        },
+        {
+            "id": 19,
+            "name": "Spaghetti 500g",
+            "price": 1.29,
+            "stock": 30,
+            "category": "Pantry"
+        },
+        {
+            "id": 20,
+            "name": "Tomato Sauce 400g",
+            "price": 0.99,
+            "stock": 40,
+            "category": "Pantry"
+        },
+        {
+            "id": 21,
+            "name": "Olive Oil 1L",
+            "price": 6.49,
+            "stock": 15,
+            "category": "Pantry"
+        }
+    ]
+}
